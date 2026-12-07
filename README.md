@@ -18,6 +18,7 @@
 ### 国内云盘分流
 
 - **baidu**：https://pan.baidu.com/s/1f1vgK7zV97Ec9FkpRi0jDg（提取码：`zyay`）
+- **feishu**：https://my.feishu.cn/docx/F71CdtgFaom1FUx40CycVTDYnkg
 
 ## 更新日志 (`v0.2.0`)
 
