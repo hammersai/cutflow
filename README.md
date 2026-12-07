@@ -15,6 +15,10 @@
 - **授权购买**：https://hammersai.com/buy/CutFlow
 - **使用文档**：https://github.com/struggler2020/CutFlow
 
+### 国内云盘分流
+
+- **baidu**：https://pan.baidu.com/s/1f1vgK7zV97Ec9FkpRi0jDg（提取码：`zyay`）
+
 ## 更新日志 (`v0.2.0`)
 
 v0.2.0: 全面上线 72 个 MCP 工具（696 参数）、CutFlow Studio Pro VisionGlass 15 个专业检视面板与播放态主线程流畅度优化、100% 剪映 10.x/11.x 原生加密草稿读写闭环、无头 GPU MP4 渲染、OTIO 交换，并正式接入 DistCraft v3.14 发布体系。
