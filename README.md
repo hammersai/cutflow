@@ -1,4 +1,4 @@
-# CutFlow AI 智能视频剪辑套件 & Studio (`v0.3.0`)
+# CutFlow AI 智能视频剪辑套件 & Studio (`v0.3.2`)
 
 > 面向创作者与 AI 助手的本地智能视频剪辑套件，用自然语言即可完成自动剪辑、配音字幕、画面包装与成片导出，并内置 CutFlow Studio 可视化时间轴工作台随时精修。
 
@@ -20,9 +20,9 @@
 - **baidu**：https://pan.baidu.com/s/1f1vgK7zV97Ec9FkpRi0jDg（提取码：`zyay`）
 - **feishu**：https://my.feishu.cn/docx/F71CdtgFaom1FUx40CycVTDYnkg
 
-## 更新日志 (`v0.3.0`)
+## 更新日志 (`v0.3.2`)
 
-v0.3.0 正式上线双击直装桌面版（macOS .dmg 与 Windows Setup.exe）：开箱自带独立运行环境与 CutFlow Studio 可视化工作台，无需安装 Python 或配置命令行，内置图形化「授权与 AI 助手接入中心」，一键完成 7 天免费试用/授权激活与主流 AI 客户端接入。
+v0.3.2 桌面端稳定性与全页面自适应显示重磅修复：1) 修复 macOS/Windows 原生桌面端首次进入工作台因跨站 Cookie 策略触发 UNAUTHORIZED 无法打开的问题，改为零重定向桌面握手 + 双轨鉴权；2) 全面修复主工作台顶栏/属性检查器/时间线工具栏及「授权与 AI 助手接入中心」等全部 6 个弹窗和浮层在 MacBook 常见屏幕与 1080×700 最小窗口下的裁切溢出问题，清洗桌面端授权引导文案并补齐缺失图标；3) 新增单实例聚焦守护、安装路径/双副本自检与启动诊断日志。
 
 ---
 _Managed automatically by DistCraft Hub._
