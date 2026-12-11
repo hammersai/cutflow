@@ -1,4 +1,4 @@
-# CutFlow AI 智能视频剪辑套件 & Studio (`v0.2.1`)
+# CutFlow AI 智能视频剪辑套件 & Studio (`v0.3.0`)
 
 > 面向创作者与 AI 助手的本地智能视频剪辑套件，用自然语言即可完成自动剪辑、配音字幕、画面包装与成片导出，并内置 CutFlow Studio 可视化时间轴工作台随时精修。
 
@@ -20,9 +20,9 @@
 - **baidu**：https://pan.baidu.com/s/1f1vgK7zV97Ec9FkpRi0jDg（提取码：`zyay`）
 - **feishu**：https://my.feishu.cn/docx/F71CdtgFaom1FUx40CycVTDYnkg
 
-## 更新日志 (`v0.2.1`)
+## 更新日志 (`v0.3.0`)
 
-v0.2.1 更新说明：全面优化对外产品介绍、多平台技能包与安装指引说明；支持自然语言全流程自动视频剪辑、CutFlow Studio 可视化时间轴工作台与画面批注精修、口播静音与口癖清理、智能配音字幕、响度均衡及一键成片导出。
+v0.3.0 正式上线双击直装桌面版（macOS .dmg 与 Windows Setup.exe）：开箱自带独立运行环境与 CutFlow Studio 可视化工作台，无需安装 Python 或配置命令行，内置图形化「授权与 AI 助手接入中心」，一键完成 7 天免费试用/授权激活与主流 AI 客户端接入。
 
 ---
 _Managed automatically by DistCraft Hub._
