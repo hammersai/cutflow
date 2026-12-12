@@ -1,4 +1,4 @@
-# CutFlow AI 智能视频剪辑套件 & Studio (`v0.3.3`)
+# CutFlow AI 智能视频剪辑套件 & Studio (`v0.4.0`)
 
 > 面向创作者与 AI 助手的本地智能视频剪辑套件，用自然语言即可完成自动剪辑、配音字幕、画面包装与成片导出，并内置 CutFlow Studio 可视化时间轴工作台随时精修。
 
@@ -20,9 +20,9 @@
 - **baidu**：https://pan.baidu.com/s/1f1vgK7zV97Ec9FkpRi0jDg（提取码：`zyay`）
 - **feishu**：https://my.feishu.cn/docx/F71CdtgFaom1FUx40CycVTDYnkg
 
-## 更新日志 (`v0.3.3`)
+## 更新日志 (`v0.4.0`)
 
-v0.3.3 授权激活体验与复杂网络环境兼容重磅修复：1) 全面优化 macOS / Windows 授权联网通道，完美兼容系统代理、Surge / Clash 透明代理及企业证书环境，支持异常代理自动回退直连并智能识别完整授权码与简版卡密；2) 在「授权与 AI 助手接入中心」新增弹窗内联状态/错误提示区与置顶全局提示条，彻底解决弹窗内点击激活或开启试用时报错被遮罩遮挡导致看似无响应的问题，并支持回车快捷激活与准确展示授权有效期；3) 增强桌面应用启动环境自洁能力与运行期诊断日志记录。
+v0.4.0 架构重磅升级 · 全新「Agent 侧主导接入」与本地固定 MCP 服务中心：1) CutFlow Studio 内置固定本地 Streamable HTTP MCP 服务端点（默认 http://127.0.0.1:17890/mcp，支持界面一键启停、实时调用计数与端口冲突自动分配），全面告别路径失效与版本升级重配烦恼；2) 彻底升级「CutFlow 授权与 AI 助手连接中心」，零改写第三方 AI 客户端私有配置文件，直接提供 Cursor / VS Code 官方一键安装协议、Claude Code / Codex 官方终端命令、通用 HTTP/STDIO 配置及面向小白的「复制给 AI 助手自接入指令」；3) 工具使用规范与场景工作流通过 MCP 协议实时下发（cutflow://guide/workflow），客户端永远同步最新能力，无需再手动拷贝维护 Skill 副本。
 
 ---
 _Managed automatically by DistCraft Hub._
